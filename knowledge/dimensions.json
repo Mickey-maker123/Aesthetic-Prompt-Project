@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "dimensions": {
+    "composition_space": "构图与空间",
+    "color_relationships": "色彩关系",
+    "lighting": "光影",
+    "material_expression": "材质与表现",
+    "subject_environment": "主体与环境关系",
+    "mood_intent": "氛围与表现意图",
+    "subject_identity": "题材与主体身份",
+    "custom": "用户自定义描述"
+  }
+}

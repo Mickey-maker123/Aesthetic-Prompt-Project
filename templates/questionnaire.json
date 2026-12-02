@@ -1,0 +1,44 @@
+{
+  "schema_version": 2,
+  "id": "questionnaire-REPLACE",
+  "batch_id": "batch-REPLACE",
+  "purpose": "unknown",
+  "page_size": 3,
+  "questions": [
+    {
+      "id": "question-01",
+      "version": 1,
+      "sample_id": "REPLACE_WITH_REAL_SAMPLE_ID",
+      "sample_sha256": "REPLACE_WITH_REAL_SHA256",
+      "short_label": "01",
+      "overview": "替换为实际查看后的中性概述",
+      "observation_event_id": "REPLACE_WITH_REAL_OBSERVATION_EVENT",
+      "options": [
+        {
+          "id": "A",
+          "text": "替换为此图实际特点",
+          "type": "observation",
+          "dimension_id": "custom"
+        },
+        {
+          "id": "B",
+          "text": "替换为此图实际特点",
+          "type": "observation",
+          "dimension_id": "custom"
+        },
+        {
+          "id": "C",
+          "text": "替换为此图实际特点",
+          "type": "observation",
+          "dimension_id": "custom"
+        },
+        {
+          "id": "D",
+          "text": "替换为此图实际特点",
+          "type": "observation",
+          "dimension_id": "custom"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "observation",
+  "text": "替换为实际看图观察",
+  "source": "替换为准确来源",
+  "sample_ids": [
+    "REPLACE_WITH_REAL_SAMPLE_ID"
+  ],
+  "viewed_sha256": "REPLACE_WITH_REAL_SHA256",
+  "scope": "unknown"
+}

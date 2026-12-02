@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "id": "task-REPLACE",
+  "revision": 1,
+  "status": "in_progress",
+  "request": "替换为当前要求",
+  "composition": [],
+  "exceptions": [],
+  "prompt_versions": [],
+  "results": [],
+  "feedback_event_ids": []
+}

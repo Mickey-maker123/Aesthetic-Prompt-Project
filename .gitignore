@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+work/
+*.tmp
+*.lock
+.DS_Store
+Thumbs.db
+state/pending-transaction.json

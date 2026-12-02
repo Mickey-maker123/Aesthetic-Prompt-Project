@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "revision": 0,
+  "onboarding": {
+    "completed": false
+  },
+  "interaction": {
+    "mode": "standard",
+    "clarification_questions": 2,
+    "questionnaire_page_size": 3,
+    "language": "zh-CN"
+  },
+  "iteration": {
+    "cadence": "balanced",
+    "max_proposals_per_round": 1
+  },
+  "storage": {
+    "archive_accessible_chat_attachments": true,
+    "auto_git_commit": false,
+    "auto_git_push": false
+  },
+  "platform": {
+    "preferred": "Krea",
+    "model": null,
+    "verified_profile": null
+  },
+  "timezone": "Asia/Shanghai"
+}

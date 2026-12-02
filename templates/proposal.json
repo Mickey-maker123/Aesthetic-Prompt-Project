@@ -1,0 +1,10 @@
+{
+  "schema_version": 2,
+  "id": "proposal-REPLACE",
+  "base_revision": 0,
+  "reason": "替换为具体更新依据",
+  "evidence_ids": [],
+  "questions": [],
+  "changes": [],
+  "validation_plan": "替换为实际验证方法"
+}

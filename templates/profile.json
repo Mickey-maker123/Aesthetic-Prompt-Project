@@ -1,0 +1,19 @@
+{
+  "id": "profile-REPLACE",
+  "version": 1,
+  "status": "candidate",
+  "title": "替换为通俗名称",
+  "summary": "替换为有依据的描述",
+  "domains": [],
+  "exclusions": [],
+  "representatives": [],
+  "dimensions": [],
+  "relationships": [],
+  "allowed_variations": [],
+  "unknowns": [],
+  "derived_from": [],
+  "evidence_ids": [],
+  "conditions": {
+    "mode": "persistent"
+  }
+}
